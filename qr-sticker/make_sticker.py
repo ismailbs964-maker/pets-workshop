@@ -21,7 +21,7 @@ import textrender as tr
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 FONTS = os.path.join(ROOT, "assets", "fonts")
-OUT = os.path.join(HERE, "out")
+OUT = os.path.join(HERE, "sticker")
 
 # The link the sticker points at (trailing empty "&text=" dropped: same target,
 # shorter payload = less dense / easier to scan code).

@@ -16,9 +16,9 @@ to stay readable when printed small.)
 
 | File | Use |
 | --- | --- |
-| `out/whatsapp-qr-sticker.png` | 2400 × 2400 px, transparent die-cut corners (~20 cm @ 300 dpi) — the master file for a print shop |
-| `out/whatsapp-qr-sticker-print-10cm.pdf` | 10 × 10 cm page, 300 dpi — send this straight to a printer |
-| `out/whatsapp-qr-sticker-preview.png` | proof with a white background (what it looks like printed / on a phone) |
+| `sticker/whatsapp-qr-sticker.png` | 2400 × 2400 px, transparent die-cut corners (~20 cm @ 300 dpi) — the master file for a print shop |
+| `sticker/whatsapp-qr-sticker-print-10cm.pdf` | 10 × 10 cm page, 300 dpi — send this straight to a printer |
+| `sticker/whatsapp-qr-sticker-preview.png` | proof with a white background (what it looks like printed / on a phone) |
 
 ## Rebuild
 

@@ -14,7 +14,7 @@ from PIL import Image, ImageFilter
 
 from make_sticker import URL
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sticker")
 PREVIEW = os.path.join(OUT, "whatsapp-qr-sticker-preview.png")
 
 
